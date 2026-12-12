@@ -4,7 +4,7 @@ This repo contains the firmware for the Blank Slate PCB.
 
 For full build guide for the Blank Slate, see https://docs.lpgala.xyz/docs/blank-slate-build-guide/overview/
 
-# Soft Off Support
+# Soft Off Supportt
 
 Blank Slate includes support for a ZMK feature this is still [in a PR](https://github.com/zmkfirmware/zmk/pull/1942). By default, this repository builds against that feature branch to ensure that works properly.
 
